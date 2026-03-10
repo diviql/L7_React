@@ -1,0 +1,116 @@
+.app {
+  max-width: 880px;
+  margin: 0 auto;
+  background: #ffffff;
+  padding: 28px 32px 36px;
+  border-radius: 22px;
+  box-shadow: 0 25px 60px rgba(244, 143, 177, 0.25);
+}
+
+.app h1 {
+  text-align: left;
+  margin-bottom: 18px;
+  color: #f06292;
+  font-size: 26px;
+}
+
+.app > button {
+  display: inline-block;
+  margin: 12px 0 20px 0; 
+  background: linear-gradient(135deg, #f48fb1, #f06292);
+  color: #fff;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 14px;
+  font-size: 14px;
+  cursor: pointer;
+  box-shadow: 0 6px 16px rgba(244, 143, 177, 0.35);
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.app > button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 22px rgba(244, 143, 177, 0.45);
+}
+
+.filters {
+  display: flex;
+  gap: 10px;
+  margin: 26px 0;
+}
+
+.filters span {
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 13px;
+  cursor: pointer;
+  background: #fff0f6;
+  color: #f06292;
+  transition: background 0.2s, color 0.2s;
+}
+
+.filters span:hover {
+  background: #f48fb1;
+  color: #fff;
+}
+
+table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0 12px;
+}
+
+thead {
+  display: none;
+}
+
+tr {
+  background: #fff7fa;
+  border-radius: 16px;
+  box-shadow: 0 6px 18px rgba(244, 143, 177, 0.15);
+}
+
+td {
+  padding: 16px 18px;
+  font-size: 14px;
+}
+
+td:first-child {
+  font-weight: 600;
+  color: #333;
+}
+
+td:last-child {
+  text-align: right;
+}
+
+tr:hover {
+  background: #ffeef4;
+}
+
+td input,
+td select {
+  width: 100%;
+  padding: 8px 10px;
+  font-size: 14px;
+  border-radius: 10px;
+  border: 1px solid #f8bbd0;
+  outline: none;
+}
+
+td input:focus,
+td select:focus {
+  border-color: #f06292;
+}
+
+td button {
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  transition: transform 0.15s;
+}
+
+td button:hover {
+  transform: scale(1.25);
+}
